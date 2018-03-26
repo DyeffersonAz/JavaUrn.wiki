@@ -1,3 +1,3 @@
 Bem-vindo à wiki do JavaUrn!
 
-Cheque aqui os nossos artigos:
+Cheque os nossos artigos na barra à sua esquerda!
